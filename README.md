@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-Hi, I’m Trishal Muthan! Currently, I’m living in the Northern Virginia/DC area and working as a Software Engineer at BTI360. I recently graduated in May 2025 with a bachelor’s in computer science (BSCS) from the University of Virginia’s School of Engineering and Applied Sciences.
+Hi, I’m Trey! I'm a software engineer @ BTI360, where I'm focused on building LLM-powered applications and full-stack software to bring AI into production. I'm based out of the Northern Virginia/DC area.
 - I'm happy to collaborate on projects! Feel free to reach out if your interested or just want to chat.
 - [https://trishalmuthan.me](https://trishalmuthan.me/)
 - Email: tmmuthan@gmail.com
